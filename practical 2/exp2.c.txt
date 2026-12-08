@@ -1,0 +1,10 @@
+#include <stdio.h>
+
+/* This is a multi-line comment.
+   The program prints a message. */
+int main()
+{
+    // This is a single line comment
+    printf("Hello, C!\n");   // prints the message
+    return 0;
+}
